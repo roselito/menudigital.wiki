@@ -1,0 +1,12 @@
+ @Data
+ @Entity
+ public class Registro {
+     @Id
+     @GeneratedValue(strategy = GenerationType.IDENTITY)
+     private Integer id;
+     private String campo1;
+     @DateTimeFormat(pattern = "dd/MM/YYYY")
+     private Date data1;
+     @NumberFormat(style = Style.CURRENCY)
+     private Double numero1;
+ }
