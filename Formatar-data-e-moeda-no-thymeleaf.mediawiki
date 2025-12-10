@@ -1,0 +1,10 @@
+;no modelo:
+ @DateTimeFormat(pattern="dd/MM/YYYY")
+ private Date data1
+
+ @NumberFormat(style = Style.CURRENCY)
+ private Double numero1;
+;no arquivo html:
+ th:text="${{registro.data1}}"
+
+ th:text="${{registro.numero1}}"
