@@ -1,0 +1,2 @@
+ public interface RegistrosRepository extends CrudRepository<Registro, Integer> {
+ }
