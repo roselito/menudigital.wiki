@@ -1,0 +1,14 @@
+'''Exemplo com busca de CEP viaCEP'''
+
+    @GetMapping("/buscarCEP/{cep}")
+    public String buscarCep(@PathVariable String cep, Model model) {
+        ... 
+        // código para obtenção dos dados
+        ...
+        // preenchimento do modelo com os dados obtidos
+        model.addAttribute("endereco", array[7]);
+        ...
+        // retornar um fragmento (addressContent) que está dentro de uma página html (fragments/modals/address)
+        return "fragments/modals/address :: addressContent";
+
+Os dados do modelo vão junto com a estrutura HTML, como se fossem chamados pelo método tradicional.
