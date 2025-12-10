@@ -1,0 +1,22 @@
+;dados:
+
+ @Component
+ @Scope(value = WebApplicationContext.SCOPE_SESSION)
+ @Data
+ public class UserSessionData {
+     private String nome;
+     
+ }
+
+;uso em outras classes:
+
+ @Controller
+ @Scope(value = "session", proxyMode = ScopedProxyMode.TARGET_CLASS)
+ public class MainController {
+ 
+     @Autowired
+     UserSessionData userSessionData;
+ …
+ userSessionData.setNome("Nome do usuário");
+ …
+ model.addAttribute("userName", userSessionData.getNome());
