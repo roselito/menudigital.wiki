@@ -1,0 +1,6 @@
+ @RequestMapping(value="/mostrar")
+ public String mostrarRegistro(HttpServletRequest request,Model model) {
+ List<Registro> registros = new ArrayList();
+ …
+ model.addAttribute("registros", registros);
+ return "mostrar";
