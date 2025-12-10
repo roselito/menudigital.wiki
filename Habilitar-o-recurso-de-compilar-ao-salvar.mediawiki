@@ -1,0 +1,13 @@
+Ao habilitar o recurso de compilar ao salvar, o devtools do Spring Boot reexecuta o projeto "on flying", na medida do possível.
+
+;pom.xml:
+
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-devtools</artifactId>
+            <scope>runtime</scope>
+        </dependency>
+
+;netbeans:
+
+:propriedades do projeto → compilar → compilar ao salvar
