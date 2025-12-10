@@ -1,0 +1,4 @@
+ @Autowired
+ private RegistrosRepository registrosRepository;
+ …
+ List<Registro> registros = new ArrayList((Collection) registrosRepository.findAll());
