@@ -1,0 +1,11 @@
+Configurações importantes no Filezilla - servidor
+
+# Criar usuário
+## Associar Shared Folder (e.g. c:\xampp\htdocs)<br>Configurar permissões - o padrão é somente leitura<br><img width="806" height="541" alt="image" src="https://github.com/user-attachments/assets/ab1f7a02-4f51-4721-9298-5538563ec787" />
+#: 
+# Edit Settings:
+## Passive mode settings<br>Configurar custom port range (e.g. 50000 - 51000) e liberar no firewall
+## SSL/TLS settings<br><img width="743" height="512" alt="image" src="https://github.com/user-attachments/assets/f348738c-bb75-45b9-a875-c8a7cfd95c44" />
+
+Configurações no cliente
+#No gerenciador de sites<BR>Criptografia: '''Requer FTP sobre TLS explícito'''
