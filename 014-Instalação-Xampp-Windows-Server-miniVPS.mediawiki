@@ -1,0 +1,3 @@
+ HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\policies\system\EnableLUA
+
+0 ou 1 para desabilitar/habilitar
