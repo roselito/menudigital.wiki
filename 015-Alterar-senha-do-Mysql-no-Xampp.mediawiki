@@ -1,0 +1,3 @@
+Entrar no terminal do Xampp
+
+ mysqladmin -u root password
