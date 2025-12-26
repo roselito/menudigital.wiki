@@ -8,5 +8,5 @@ Para resolver, modificar o arquivo '''httpd.conf''':
  # documents. By default, all requests are taken from this directory, but
  # symbolic links and aliases may be used to point to other locations.
  #
- DocumentRoot <b>"C:/xampp/htdocs"</b>
+ DocumentRoot "C:/xampp/htdocs"
  <Directory "C:/xampp/htdocs">
