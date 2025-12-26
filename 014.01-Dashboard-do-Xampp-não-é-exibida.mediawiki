@@ -1,0 +1,12 @@
+Após a instalação do Xampp, '''sempre verificar se o dashboard está funcionando'''!
+
+Um erro comum é que a configuração do Apache, por padrão aponta para '''C:\WordPress'''.
+
+Para resolver, modificar o arquivo '''httpd.conf''':
+ #
+ # DocumentRoot: The directory out of which you will serve your
+ # documents. By default, all requests are taken from this directory, but
+ # symbolic links and aliases may be used to point to other locations.
+ #
+ DocumentRoot <b>"C:/xampp/htdocs"</b>
+ <Directory "C:/xampp/htdocs">
