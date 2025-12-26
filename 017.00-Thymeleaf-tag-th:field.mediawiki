@@ -1,0 +1,7 @@
+'''th:field''' causa no código html gerado a criação automática das tags '''id''' e '''name''':
+ <label class="mb-2 w-100">Nome</label>
+ <input class="mb-2 w-100" type="text" required="true" th:field="*{nome}" ></input>
+Código html gerado:
+
+ <label class="mb-2 w-100">Nome</label>
+ <input class="mb-2 w-100" type="text" required="true" id="nome" name="nome" value="" >
