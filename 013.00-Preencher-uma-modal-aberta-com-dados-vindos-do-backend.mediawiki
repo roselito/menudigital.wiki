@@ -6,6 +6,7 @@
            url:"/buscarCEP/"+cepDigitado,
            success: function(htmlContent){
                // o div #modalAddressContent é substituído pelo html que vem do return de /buscarCEP
+               // ele vem imediatamente antes da declaração do fragmento que vai ser retornado de /buscarCEP
                // e os dados são extraídos dos atributos adicionados ao model, também em  /buscarCEP
                $('#modalAddressContent').html(htmlContent);
            }
