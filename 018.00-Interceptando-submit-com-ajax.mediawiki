@@ -1,0 +1,37 @@
+Para controlar totalmente a submissão de um formulário e a atualização de trechos da página com ajax, seguir os seguintes procedimentos:
+
+1. No formulário, '''configurar um id''' e colocar um '''interceptador javascript na tag onsubmit''':
+
+ <form th:action="@{/login}"
+ 	  onsubmit="submitLogin(event)"
+ 	  id="formLogin"
+ 	  th:if="${userLogin}"
+ 	  th:object="${userLogin}" method="post" class="col-12 lh-sm">
+2. Em um arquivo de script que seja carregado na página onde estiver o formulário, criar a função interceptadora com javascript:
+ function submitLogin(event) {
+     event.preventDefault();
+     var form = $('#formLogin');
+     var url = form.attr('action');
+     var formData = form.serialize();
+     var formMethod = form.attr('method');
+     $.ajax({
+         method: formMethod,
+         url: url,
+         data: formData,
+         success: function (htmlContent) {
+             if (String(htmlContent).indexOf("Erros encontrados") < 0) {
+                 $('#modalLogin').modal('hide');
+                 $('.modal-backdrop').remove();
+                 $('#cabecalho').html(htmlContent);
+             } else {
+                 $('#modalLoginContent').html(htmlContent);
+                 $('#toastErrosLogin').toast('show');
+             }
+         }
+     });
+ }
+3. Alguns pontos que merecem atenção:
+
+# Detectar se o formulário contém erros pode ser feito verificando algum texto dentro de um toast que seja renderizado somente quando houver campos com erros ('''th:if="${#fields.hasErrors()}"''').
+# Se o modal-backdrop permanecer na tela, pode ser retirado programaticamente ('''$('.modal-backdrop').remove();''').
+# O toast vem renderizado com o fragmento do backend - se houver erros. Mas tem que ser exibido manualmente com javascript ('''$('#toastErrosLogin').toast('show');''').
