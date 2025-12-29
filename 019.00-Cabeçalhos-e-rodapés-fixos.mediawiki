@@ -3,7 +3,7 @@ Para fixar um div na parte superior ou na parte inferior do viewport, basta acre
 <pre><div class="... fixed-top">
     ...
 </div>
-<div class="... fixed-top">
+<div class="... fixed-bottom">
     ...
 </div></pre>
 Esses divs podem ser declarados '''em qualquer parte do html'''.
